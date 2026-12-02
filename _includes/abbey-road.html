@@ -1,0 +1,15 @@
+<div class="abbey-road" id="abbey-road" popover="manual" hidden>
+  <div class="abbey-road__street" aria-hidden="true"></div>
+  {% comment %}Photographic cutouts from the original Abbey Road cover by Iain Macmillan: https://www.thebeatles.com/abbey-road{% endcomment %}
+  <div class="abbey-road__band" role="img" aria-label="The four Beatles from the Abbey Road cover crossing in single file. John leads with his hands in his pockets, followed by Ringo, Paul and George.">
+    <template>
+      {% for row in (0..3) reversed %}
+        <div class="abbey-road__walker" style="--row: {{ row }}">
+          <img src="{{ '/images/abbey-road/cover-walk.webp' | relative_url }}?v=12913b02" alt="" draggable="false">
+        </div>
+      {% endfor %}
+    </template>
+  </div>
+  <button type="button" class="abbey-road__dismiss" aria-label="Dismiss Abbey Road crossing" title="Dismiss crossing (Esc)">&times;</button>
+</div>
+<script src="{{ '/assets/js/abbey-road.js' | relative_url }}?v=6959eff0"></script>
